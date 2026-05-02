@@ -134,11 +134,11 @@ KCG College of Technology, Anna University (2017 - 2021)
 ## 📊 GitHub Analytics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=shamkarthik&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Sham Karthik S's GitHub Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=shamkarthik&theme=tokyonight" alt="Sham Karthik S's GitHub Stats" />
   <br/><br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shamkarthik&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=shamkarthik&theme=tokyonight" alt="Repos per Language" />
   <br/><br/>
-  <img src="https://streak-stats.demolab.com/?user=shamkarthik&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" alt="GitHub Streak" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=shamkarthik&theme=tokyonight" alt="Most Commit Language" />
 </div>
 
 ---
