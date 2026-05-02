@@ -60,7 +60,7 @@ I'm a **Software Engineer** with 3+ years of experience building cross-platform 
 
 ---
 
-## � Work Experience
+## 💼 Work Experience
 
 ### Software Engineer | Hexaware Technologies (Jan 2021 – Present)
 
@@ -97,7 +97,7 @@ I'm a **Software Engineer** with 3+ years of experience building cross-platform 
 
 ---
 
-## �📂 Featured Projects
+## 📂 Featured Projects
 
 ### 🔥 Open Source & Developer Tools
 
@@ -160,16 +160,10 @@ I'm always open to discussing:
 - 📱 React Native and native mobile development
 
 <p align="center">
-  <a href="https://linkedin.com/in/shamkarthik">LinkedIn</a> •
+  <a href="https://www.linkedin.com/in/sham-karthik-s/">LinkedIn</a> •
   <a href="https://github.com/shamkarthik">GitHub</a> •
   <a href="https://twitter.com/shamkarthik">Twitter</a> •
   <a href="mailto:shamkarthik88@gmail.com">Email</a>
-</p>
-
----
-
-<p align="center">
-  <em>⚡ "Code is like humor. When you have to explain it, it's bad." – Cory House</em>
 </p>
 
 <p align="center">
