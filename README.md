@@ -35,13 +35,12 @@
 ---
 
 ### 📊 GitHub Stats
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=shamkarthik&show_icons=true&theme=vue-dark&hide_border=true" alt="Sham's GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shamkarthik&layout=compact&theme=vue-dark&hide_border=true" alt="Top Languages" />
-</p>
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=shamkarthik&theme=vue-dark&hide_border=true" alt="GitHub Streak" />
-</p>
+
+![Sham's GitHub Stats](https://github-readme-stats.vercel.app/api?username=shamkarthik&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=shamkarthik&layout=compact&theme=tokyonight&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com/?user=shamkarthik&theme=tokyonight&hide_border=true)
 
 ---
 
