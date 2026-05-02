@@ -15,14 +15,12 @@
 
 ## 🚀 About Me
 
-I'm a **Software Engineer** with 3+ years of experience building cross-platform mobile solutions, microservices, and developer tools. Currently focused on React Native, computer vision integration, and on-device ML capabilities.
+I'm a **Software Engineer** and **Open Source Contributor** focused on React Native, computer vision integration, and on-device ML capabilities.
 
 - 💼 **Current Focus**: React Native Turbo Modules, C++ Native Modules, OpenCV, on-device Computer Vision & LLM integration (Gemma, Llama)
 - 🛠️ **Open Source Creator**: [**react-native-nitro-opencv**](https://github.com/shamkarthik/react-native-nitro-opencv) & [**react-native-nitro-cam**](https://github.com/shamkarthik/react-native-nitro-cam)
-- 🏢 **Experience**: Hexaware Technologies (2021-2023), working with Microservices, NestJS, React, Azure, Python, Angular
-- 🎓 **Education**: B.E. - ECE, KCG College of Technology, Anna University (2017-2021)
 - 🌱 **Exploring**: RAG creation with Turso DB, on-device AI/ML, advanced TypeScript tooling
-- 📫 **Reach me at**: [arthik88@gmail.com](mailto:arthik88@gmail.com)
+- 📫 **Reach me at**: [shamkarthik88@gmail.com](mailto:shamkarthik88@gmail.com)
 
 ---
 
@@ -60,44 +58,7 @@ I'm a **Software Engineer** with 3+ years of experience building cross-platform 
 
 ---
 
-## 💼 Work Experience
-
-### Software Engineer | Hexaware Technologies (Jan 2021 – Present)
-
-**PepIris** (React Native, C++ Turbo Modules, OpenCV, Co-pilot)
-- Working on on-device Computer Vision with support for Gemma, Llama, and RAG creation with Turso DB
-- R&D for fraud photo detection using computer vision and sensor values
-- Panorama image generation from video
-- Improved application performance by 20% through profiling and optimization
-- Implemented RN New Architecture Turbo Native modules, VisionCamera, OpenCV, ONNX model integration
-
-**Innovation Incrementality V2** (React, TypeScript, Docker, Ant Design, Redux Toolkit)
-- Redesigned Analytics Dashboard supporting 5+ international markets with i18n implementation
-- Built configurable UI for multi-market adaptability, reducing time-to-market by 20%
-- Developed 10+ reusable components, reducing development time by 25%
-- Integrated SSO with Microsoft O365, improving authentication efficiency by 15%
-
-**App Templates** (React, TypeScript, Docker, MUI, Redux Toolkit)
-- Created production-ready templates, accelerating new project development by 30%
-- Built 10+ reusable components compatible with both Ant Design and MUI
-- Optimized for React Hook Form integration
-- Resolved 5+ critical bugs and authored detailed documentation
-
-**RapidX** (Microservices, TypeScript, NestJS, React, Azure, MongoDB, .NET, Docker)
-- Supported architecture and implementation of 4+ microservices with design patterns
-- Optimized JWT authorization, improving security, scalability, and reliability by 40%
-- Created microservice to automate CI/CD YAML file generation
-- Led bug fixes, code reviews, and performance testing with JMeter (30% throughput boost)
-
-**AutomatON** (Python, Angular, JS, jQuery, MariaDB, Electron, Windows/Linux)
-- Redesigned authentication and user permission management in Angular frontend
-- Implemented flexible authentication system (SSO, LDAP, DB login) reducing login time by 15%
-- Created custom DevOps tool for RPA script management across environments
-- Resolved 70+ critical bugs and rewrote reusable code blocks for Pywinauto (20% efficiency gain)
-
----
-
-## 📂 Featured Projects
+##  Featured Projects
 
 ### 🔥 Open Source & Developer Tools
 
@@ -111,23 +72,6 @@ I'm a **Software Engineer** with 3+ years of experience building cross-platform 
 | **[payfynder](https://github.com/shamkarthik/payfynder)** | Cross-browser extension for finding salary estimates from survey data | `React` `Web Scraping` `Extension` |
 
 </div>
-
----
-
-## 🎓 Education & Certifications
-
-### Education
-**B.E. - Electronics and Communication Engineering**  
-KCG College of Technology, Anna University (2017 - 2021)
-
-### Certifications
-- **CEFR Level B1** - Business English Communication Certification by Cambridge
-- **Python Programming Certification** - NIIT Chennai
-
-### Language Skills
-- **English**: Expert (Read, Write, Speak)
-- **Tamil**: Expert (Read, Write, Speak)
-- **Hindi**: Beginner (Read, Write, Speak)
 
 ---
 
