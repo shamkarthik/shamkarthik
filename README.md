@@ -1,115 +1,119 @@
-<h1 align="center">Hi there, I'm Sham Karthik S 👋</h1>
-
 <p align="center">
-  <em>Software Engineer | Mobile Developer | Open Source Contributor</em>
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1220,50:12305E,100:1D4ED8&height=170&section=header&text=Sham%20Karthik%20S&fontSize=42&fontColor=FFFFFF&fontAlignY=42&desc=Senior%20AI%2FML%20Engineer&descAlignY=62&descSize=17" alt="Sham Karthik S — Senior AI/ML Engineer" />
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/sham-karthik-s/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://github.com/shamkarthik"><img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://twitter.com/shamkarthik"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=flat&logo=twitter&logoColor=white" alt="Twitter" /></a>
-  <a href="mailto:shamkarthik88@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>
+  <em>On-device AI · Computer Vision · Mobile Systems</em>
+</p>
+
+<p align="center">
+  <a href="https://shamkarthik.github.io"><img src="https://img.shields.io/badge/Portfolio-1D4ED8?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/sham-karthik-s/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://medium.com/@shamkarthik88"><img src="https://img.shields.io/badge/Medium-12100E?style=flat-square&logo=medium&logoColor=white" alt="Medium" /></a>
+  <a href="mailto:shamkarthik88@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 ---
 
-## 🚀 About Me
+## 👋 About
 
-I'm a **Software Engineer** and **Open Source Contributor** focused on React Native, computer vision integration, and on-device ML capabilities.
+I'm a **Senior AI/ML Engineer at [Tiger Analytics](https://www.tigeranalytics.com/)**, based in Chennai, India. I build AI that runs **on the device** — computer vision, on-device language models, and the mobile apps that carry them.
 
-- 💼 **Current Focus**: React Native Turbo Modules, C++ Native Modules, OpenCV, on-device Computer Vision & LLM integration (Gemma, Llama)
-- 🛠️ **Open Source Creator**: [**react-native-nitro-opencv**](https://github.com/shamkarthik/react-native-nitro-opencv) & [**react-native-nitro-cam**](https://github.com/shamkarthik/react-native-nitro-cam)
-- 🌱 **Exploring**: RAG creation with Turso DB, on-device AI/ML, advanced TypeScript tooling
-- 📫 **Reach me at**: [shamkarthik88@gmail.com](mailto:shamkarthik88@gmail.com)
-
----
-
-## 💼 Tech Stack & Tools
-
-### 📱 Mobile Development
-![React Native](https://img.shields.io/badge/React_Native-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-![Swift](https://img.shields.io/badge/Swift-FA7343?style=for-the-badge&logo=swift&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-
-### 💻 Programming Languages
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
-
-### 🛠️ Frameworks & Libraries
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
-![Electron](https://img.shields.io/badge/Electron-2B2E3A?style=for-the-badge&logo=electron&logoColor=9FEAF9)
-
-### ☁️ Cloud & Backend
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoft-azure&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-
-### 🎨 UI & Tools
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![MUI](https://img.shields.io/badge/MUI-007FFF?style=for-the-badge&logo=mui&logoColor=white)
-![Ant Design](https://img.shields.io/badge/Ant_Design-0170FE?style=for-the-badge&logo=ant-design&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+- 🔬 **Focus** — on-device inference, computer vision, and native mobile performance
+- 📱 **Platforms** — Android, iOS, and web; TypeScript, Kotlin, Swift, C++
+- 🧩 **Open source** — author of [react-native-nitro-opencv](https://github.com/shamkarthik/react-native-nitro-opencv) and [react-native-nitro-cam](https://github.com/shamkarthik/react-native-nitro-cam)
+- ✍️ **Writing** — notes on AI and mobile engineering on [Medium](https://medium.com/@shamkarthik88)
+- 🌍 **Open to** — relocation across the EU · English fluent
 
 ---
 
-##  Featured Projects
+## 🛠️ Tech Stack
 
-### 🔥 Open Source & Developer Tools
+**On-device AI**
 
-<div align="center">
+![ONNX Runtime](https://img.shields.io/badge/ONNX_Runtime-005CED?style=flat-square&logo=onnx&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![ExecuTorch](https://img.shields.io/badge/ExecuTorch-EE4C2C?style=flat-square)
+![MLC LLM](https://img.shields.io/badge/MLC_LLM-1A73E8?style=flat-square)
+![Gemma](https://img.shields.io/badge/Gemma-4285F4?style=flat-square&logo=google&logoColor=white)
+![Llama](https://img.shields.io/badge/Llama-0866FF?style=flat-square&logo=meta&logoColor=white)
 
-| 🚀 Project | 📝 Description | 🏷️ Tech Stack |
-|-----------|---------------|---------------|
-| **[react-native-nitro-opencv](https://github.com/shamkarthik/react-native-nitro-opencv)** | High-performance OpenCV integration for React Native using Nitro modules | `TypeScript` `OpenCV` `C++` `React Native` |
-| **[react-native-nitro-cam](https://github.com/shamkarthik/react-native-nitro-cam)** | High-performance camera module for React Native with native optimizations | `Kotlin` `Swift` `React Native` |
-| **[tldr-on](https://github.com/shamkarthik/tldr-on)** | Browser extension for LinkedIn that provides concise summaries and disables promoted content | `React` `Gemini API` `Extension` |
-| **[payfynder](https://github.com/shamkarthik/payfynder)** | Cross-browser extension for finding salary estimates from survey data | `React` `Web Scraping` `Extension` |
+**Mobile & Native**
 
-</div>
+![React Native](https://img.shields.io/badge/React_Native-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![Swift](https://img.shields.io/badge/Swift-FA7343?style=flat-square&logo=swift&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
+
+**Languages**
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+
+**Backend & Cloud**
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Turso](https://img.shields.io/badge/Turso-0F172A?style=flat-square)
+
+**Web & UI**
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
+![Redux Toolkit](https://img.shields.io/badge/Redux_Toolkit-764ABC?style=flat-square&logo=redux&logoColor=white)
+![MUI](https://img.shields.io/badge/MUI-007FFF?style=flat-square&logo=mui&logoColor=white)
+![Ant Design](https://img.shields.io/badge/Ant_Design-0170FE?style=flat-square&logo=antdesign&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
 ---
 
-## 📊 GitHub Analytics
+## 🚀 Featured Projects
 
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=shamkarthik&theme=tokyonight" alt="Sham Karthik S's GitHub Stats" />
-  <br/><br/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=shamkarthik&theme=tokyonight" alt="Repos per Language" />
-  <br/><br/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=shamkarthik&theme=tokyonight" alt="Most Commit Language" />
-</div>
-
----
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=shamkarthik&theme=tokyonight&no-frame=true&no-bg=false&margin-w=4&row=1&column=7" alt="GitHub Trophies" />
-</div>
+| Project | What it does | Built with |
+| :-- | :-- | :-- |
+| **[react-native-nitro-opencv](https://github.com/shamkarthik/react-native-nitro-opencv)** | Native OpenCV bindings for React Native, built on Nitro Modules | `TypeScript` `C++` `OpenCV` |
+| **[react-native-nitro-cam](https://github.com/shamkarthik/react-native-nitro-cam)** | Camera module for React Native with native Android and iOS implementations | `Kotlin` `Swift` `C++` |
+| **[TLDRON](https://github.com/shamkarthik/tldron)** | Chrome/Edge extension that summarizes LinkedIn posts with Gemini and hides promoted content | `React` `TypeScript` `Gemini API` |
+| **[Payfynder](https://github.com/shamkarthik/payfynder)** | Cross-browser extension that surfaces salary estimates from survey data on LinkedIn jobs | `React` `TypeScript` `Web Scraping` |
+| **[Portfolio](https://shamkarthik.github.io)** | Scroll-driven personal site covering my story, work, and experience | `React` `TypeScript` `Vite` |
 
 ---
 
-## 🤝 Let's Connect!
-
-I'm always open to discussing:
-- 💡 Mobile development best practices
-- 🛠️ Open-source collaboration opportunities
-- 🚀 Innovative project ideas
-- 📱 React Native and native mobile development
+## 📊 GitHub at a glance
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/sham-karthik-s/">LinkedIn</a> •
-  <a href="https://github.com/shamkarthik">GitHub</a> •
-  <a href="https://twitter.com/shamkarthik">Twitter</a> •
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=shamkarthik&show_icons=true&hide=stars&hide_border=true&rank_icon=github&count_private=false&include_all_commits=false&theme=tokyonight" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=shamkarthik&show_icons=true&hide=stars&hide_border=true&rank_icon=github&count_private=false&include_all_commits=false&theme=default" />
+    <img height="170" src="https://github-readme-stats.vercel.app/api?username=shamkarthik&show_icons=true&hide=stars&hide_border=true&rank_icon=github&count_private=false&include_all_commits=false&theme=default" alt="Sham Karthik's GitHub stats (public repositories only)" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=shamkarthik&layout=compact&hide_border=true&langs_count=8&count_private=false&theme=tokyonight" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=shamkarthik&layout=compact&hide_border=true&langs_count=8&count_private=false&theme=default" />
+    <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shamkarthik&layout=compact&hide_border=true&langs_count=8&count_private=false&theme=default" alt="Top languages (public repositories only)" />
+  </picture>
+</p>
+
+---
+
+## 🤝 Let's connect
+
+I'm always happy to talk about **on-device AI**, **mobile architecture**, and **developer tooling** — or to collaborate on open source.
+
+<p align="center">
+  <a href="https://shamkarthik.github.io"><strong>Portfolio</strong></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/sham-karthik-s/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://medium.com/@shamkarthik88">Medium</a> &nbsp;·&nbsp;
   <a href="mailto:shamkarthik88@gmail.com">Email</a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=shamkarthik&style=flat-square&color=blue" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=shamkarthik&style=flat-square&color=1D4ED8&label=profile+views" alt="Profile views" />
 </p>
