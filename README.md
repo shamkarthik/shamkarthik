@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,50:12305E,100:1D4ED8&height=190&section=header&text=Sham%20Karthik%20S&fontSize=42&fontColor=FFFFFF&fontAlignY=36&desc=Senior%20AI%2FML%20Engineer&descAlignY=58&descSize=17&animation=fadeIn" alt="Sham Karthik S — Senior AI/ML Engineer" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1220,50:12305E,100:1D4ED8&height=170&section=header&text=Sham%20Karthik%20S&fontSize=42&fontColor=FFFFFF&fontAlignY=42&desc=Senior%20AI%2FML%20Engineer&descAlignY=62&descSize=17" alt="Sham Karthik S — Senior AI/ML Engineer" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&pause=1400&color=3B82F6&center=true&vCenter=true&width=620&lines=Building+AI+that+runs+on+the+device;React+Native+%7C+C%2B%2B+%7C+On-device+LLMs" alt="Building AI that runs on the device" />
+  <em>On-device AI · Computer Vision · Mobile Systems</em>
 </p>
 
 <p align="center">
@@ -90,22 +90,14 @@ I'm a **Senior AI/ML Engineer at [Tiger Analytics](https://www.tigeranalytics.co
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=shamkarthik&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=shamkarthik&show_icons=true&hide_border=true&rank_icon=github&theme=default" />
-    <img height="170" src="https://github-readme-stats.vercel.app/api?username=shamkarthik&show_icons=true&hide_border=true&rank_icon=github&theme=default" alt="Sham Karthik's GitHub stats" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=shamkarthik&show_icons=true&hide=stars&hide_border=true&rank_icon=github&count_private=false&include_all_commits=false&theme=tokyonight" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=shamkarthik&show_icons=true&hide=stars&hide_border=true&rank_icon=github&count_private=false&include_all_commits=false&theme=default" />
+    <img height="170" src="https://github-readme-stats.vercel.app/api?username=shamkarthik&show_icons=true&hide=stars&hide_border=true&rank_icon=github&count_private=false&include_all_commits=false&theme=default" alt="Sham Karthik's GitHub stats (public repositories only)" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=shamkarthik&layout=compact&hide_border=true&langs_count=8&theme=tokyonight" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=shamkarthik&layout=compact&hide_border=true&langs_count=8&theme=default" />
-    <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shamkarthik&layout=compact&hide_border=true&langs_count=8&theme=default" alt="Top languages" />
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=shamkarthik&hide_border=true&theme=tokyonight" />
-    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=shamkarthik&hide_border=true&theme=default" />
-    <img src="https://streak-stats.demolab.com?user=shamkarthik&hide_border=true&theme=default" alt="GitHub streak" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=shamkarthik&layout=compact&hide_border=true&langs_count=8&count_private=false&theme=tokyonight" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=shamkarthik&layout=compact&hide_border=true&langs_count=8&count_private=false&theme=default" />
+    <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shamkarthik&layout=compact&hide_border=true&langs_count=8&count_private=false&theme=default" alt="Top languages (public repositories only)" />
   </picture>
 </p>
 
